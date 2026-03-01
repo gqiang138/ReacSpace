@@ -1,0 +1,33 @@
+# File and folder paths
+readpath = F:/ganqiang/test/RDX
+outpath = F:/ganqiang/test/RDX/modify
+model = *.data.anm
+bonds = bonds.reax.bof
+dump = dump.trj
+
+# Simulation timestep in femtoseconds
+timestep = 0.25
+
+# Element mass mapping (mass:symbol)
+weightatoms = {1:'H', 12:'C', 14:'N', 16:'O', 19:'F', 27:'Al', 28:'Si', 32:'S', 56:'Fe', 64:'Cu'}
+
+# Bond order threshold settings
+cutoff={
+    'bonds':['CC', 'CN', 'CO', 'CH', 'NN', 'NO', 'NH', 'OO', 'OH', 'HH', 'NC', 'OC', 'HC', 'ON', 'HN', 'HO', 'AlC', 'AlH', 'AlN', 'AlO', 'CAl', 'HAl', 'NAl', 'OAl', 'AlAl', 'C', 'N', 'O', 'H', 'Al'],
+    'bocutoff':[0.55, 0.3, 0.65, 0.4, 0.55, 0.4, 0.55, 0.65, 0.4, 0.55, 0.3, 0.65, 0.4, 0.4, 0.55, 0.4, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0, 0, 0],
+    'default':0.3
+}
+
+# Element ordering for molecular formulas
+elementorder = {'Al':0,'C':1,'H':2,'N':3,'O':4}
+
+# Maximum bond number allowed for each element
+bondslimit = {'Al':6,'C':4,'H':1,'N':3,'O':2}
+
+# Maximum number of atoms in a species for SMILES generation
+smilimit = 500
+
+# Reverse reaction removal settings
+rmreverse = yes
+rmtimerange = 1
+rmtype = reaction
