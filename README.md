@@ -184,7 +184,7 @@ See `requirements.txt` for exact versions.
 
 ## License
 
-GNU GENERAL PUBLIC LICENSE Version 3
+GNU V3.0
 
 ## Author
 Qiang Gan  ganqiang@bit.edu.cn
