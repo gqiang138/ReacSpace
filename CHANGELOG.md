@@ -35,6 +35,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Broken clone URL in README.md (line 20)
 - Hardcoded `paraments.txt` paths in reacspacegui.py save/load/subprocess calls
 - Docstring references to old config filename in utils.py and reacspacegui.py
+- GUI window title/version label showed stale `0.9.1`; now single-sourced from package `__version__` (1.1.0) via relative import
 
 ## [1.0.0] - 2026-01-19
 
