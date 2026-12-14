@@ -10,7 +10,7 @@ import threading
 import tkinter as tk
 from tkinter import filedialog, messagebox, scrolledtext, ttk
 
-__version__ = "0.9.1"
+from . import __version__
 
 
 class ReacSpaceGUI:

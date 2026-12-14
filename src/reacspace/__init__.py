@@ -4,6 +4,8 @@ This package processes trajectory data to identify and characterize chemical rea
 occurring in complex molecular dynamics simulations.
 """
 
+__version__ = "1.1.0"
+
 # Import GUI module for console script entry point
 from . import reacspacegui
 from .arrange import arrange_data
@@ -11,7 +13,6 @@ from .reacspace import start_reacspace
 from .rmreverse import rmreverse_timerange
 from .utils import load_paraments
 
-__version__ = "1.1.0"
 __all__ = [
     "arrange_data",
     "start_reacspace",
