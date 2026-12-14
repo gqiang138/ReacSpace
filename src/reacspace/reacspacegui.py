@@ -588,8 +588,8 @@ by LAMMPS and ReaxFF force field.
 
         def execute_analysis():
             try:
-                # Get project root directory (parent of reacspace package)
-                project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+                # Get project root directory (repo root: src/reacspace/ -> src/ -> root)
+                project_root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
                 result = subprocess.run(
                     [sys.executable, 'main.py', '--mode', mode, '--param', 'config/parameters.txt'],
                     capture_output=True,
