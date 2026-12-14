@@ -27,7 +27,7 @@ pip install -r requirements.txt
 
 ## 配置
 
-在运行分析之前，使用 `paraments.txt` 配置您的特定路径和参数：
+在运行分析之前，使用 `config/parameters.txt` 配置您的特定路径和参数：
 
 ```txt
 # 读取和写入文件的文件夹路径
@@ -143,7 +143,7 @@ GUI 功能特点：
 - **模拟参数选项卡**: 设置时间步长、元素质量映射和元素顺序
 - **分析参数选项卡**: 配置键限制和 SMILES 生成设置
 - **逆反应去除选项卡**: 启用和配置逆反应过滤
-- **加载/保存参数**: 将配置保存到 `paraments.txt` 供以后使用
+- **加载/保存参数**: 将配置保存到 `config/parameters.txt` 供以后使用
 - **运行模式**: 执行单个步骤（Arrange、ReacSpace、RMReverse）或完整工作流程
 
 ## 输出文件
@@ -181,6 +181,27 @@ GUI 功能特点：
 - seaborn
 
 有关确切的版本，请参阅 `requirements.txt`。
+
+## 引用
+
+如果您在研究中使用 ReacSpace，请引用：
+
+> Ren S, Wang T, Gan Q, et al. **ReacSpace**: A novel methodology for large-scale reaction and species recognition in energetic materials[J]. *Journal of Physical Chemistry A*, 2026, 130(34): 6685–6698.
+
+DOI: [10.1021/acs.jpca.6c02231](https://doi.org/10.1021/acs.jpca.6c02231)
+
+```bibtex
+@article{Ren2026ReacSpace,
+  author  = {Ren, Shuang and Wang, Tao and Gan, Qiang and others},
+  title   = {ReacSpace: A Novel Methodology for Large-Scale Reaction and Species Recognition in Energetic Materials},
+  journal = {Journal of Physical Chemistry A},
+  year    = {2026},
+  volume  = {130},
+  number  = {34},
+  pages   = {6685--6698},
+  doi     = {10.1021/acs.jpca.6c02231}
+}
+```
 
 ## 许可证
 

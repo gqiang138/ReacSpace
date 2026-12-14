@@ -17,7 +17,7 @@ warnings.filterwarnings('ignore')
 
 def load_paraments(paraments_file):
     """
-    Load parameters from paraments.txt file.
+    Load parameters from config/parameters.txt file.
 
     Args:
         paraments_file: Path to parameter configuration file

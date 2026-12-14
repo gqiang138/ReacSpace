@@ -13,6 +13,11 @@ import argparse
 import logging
 from multiprocessing import cpu_count
 
+# Dev-mode bootstrap: allow running from repo root without pip install (src layout).
+_SRC_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'src')
+if _SRC_DIR not in sys.path:
+    sys.path.insert(0, _SRC_DIR)
+
 import pandas as pd
 
 from reacspace.arrange import arrange_data
@@ -187,8 +192,8 @@ def main():
     parser = argparse.ArgumentParser(description='ReacSpace Analysis Tool')
     parser.add_argument('--mode', type=str, default=None,
                         help='Operation mode: arrange(1), reacspace(2), rmreverse(3), or all(4)')
-    parser.add_argument('--param', type=str, default='paraments.txt',
-                        help='Parameter file path (default: paraments.txt)')
+    parser.add_argument('--param', type=str, default='config/parameters.txt',
+                        help='Parameter file path (default: config/parameters.txt)')
 
     args = parser.parse_args()
 

@@ -14,7 +14,7 @@ from .utils import load_paraments
 # Import GUI module for console script entry point
 from . import reacspacegui
 
-__version__ = '1.0.0'
+__version__ = '1.1.0'
 __all__ = [
     'arrange_data',
     'start_reacspace',

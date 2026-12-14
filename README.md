@@ -17,7 +17,7 @@ ReacSpace is a Python package for analyzing chemical reactions from molecular dy
 
 1. Clone or download this repository:
 ```bash
-git clone https://github.com/yourusername/reacspace.git
+git clone https://github.com/gqiang138/ReacSpace.git
 ```
 
 2. Install the required dependencies:
@@ -27,7 +27,7 @@ pip install -r requirements.txt
 
 ## Configuration
 
-Before running the analysis, configure `paraments.txt` with your specific paths and parameters:
+Before running the analysis, configure `config/parameters.txt` with your specific paths and parameters:
 
 ```txt
 # Folder path for read and write files
@@ -143,7 +143,7 @@ The GUI features:
 - **Simulation Parameters Tab**: Set timestep, element mass mappings, and element ordering
 - **Analysis Parameters Tab**: Configure bond limits and SMILES generation settings
 - **Reverse Reaction Removal Tab**: Enable and configure reverse reaction filtering
-- **Load/Save Parameters**: Save your configuration to `paraments.txt` for future use
+- **Load/Save Parameters**: Save your configuration to `config/parameters.txt` for future use
 - **Run Modes**: Execute individual steps (Arrange, ReacSpace, RMReverse) or the complete workflow
 
 ## Output Files
@@ -182,9 +182,30 @@ Sample input files are provided in the `sample/` directory to demonstrate the ex
 
 See `requirements.txt` for exact versions.
 
+## Citation
+
+If you use ReacSpace in your research, please cite:
+
+> Ren S, Wang T, Gan Q, et al. **ReacSpace**: A novel methodology for large-scale reaction and species recognition in energetic materials[J]. *Journal of Physical Chemistry A*, 2026, 130(34): 6685–6698.
+
+DOI: [10.1021/acs.jpca.6c02231](https://doi.org/10.1021/acs.jpca.6c02231)
+
+```bibtex
+@article{Ren2026ReacSpace,
+  author  = {Ren, Shuang and Wang, Tao and Gan, Qiang and others},
+  title   = {ReacSpace: A Novel Methodology for Large-Scale Reaction and Species Recognition in Energetic Materials},
+  journal = {Journal of Physical Chemistry A},
+  year    = {2026},
+  volume  = {130},
+  number  = {34},
+  pages   = {6685--6698},
+  doi     = {10.1021/acs.jpca.6c02231}
+}
+```
+
 ## License
 
-GNU V3.0
+This project is licensed under the GNU General Public License v3 — see the LICENSE file for details.
 
 ## Author
 Qiang Gan  ganqiang@bit.edu.cn
