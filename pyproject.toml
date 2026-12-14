@@ -71,10 +71,13 @@ target-version = "py310"
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "N", "D", "UP"]
-ignore = ["D100", "D104"]
+# D103/D401: legacy docstring gaps deferred; N803/N806: domain naming kept (A/B = reactant/product lists)
+ignore = ["D100", "D104", "D103", "D401", "N803", "N806"]
 
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["D100", "D103"]
+"main.py" = ["E402"]  # sys.path bootstrap must run before package imports
+"src/reacspace/reacspace.py" = ["E402"]  # warnings filter must run before pandas/rdkit imports
 
 # Black configuration
 [tool.black]
