@@ -24,7 +24,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Configuration file renamed: `paraments.txt` → `config/parameters.txt` (typo fixed); all references updated in main.py, reacspacegui.py, utils.py, READMEs
 - Repository URL placeholder `yourusername/reacspace` → `gqiang138/ReacSpace` in README clone instructions
 - Package entry point preserved: `reacspacegui = reacspace.reacspacegui:main`
-- Python minimum version raised implicitly via requires-python >=3.8 (was >=3.7)
+- Python minimum version set to >=3.10 (dropped EOL 3.8/3.9; CI matrix covers 3.10 and 3.12)
 
 ### Removed
 - Legacy `setup.py` (superseded by pyproject.toml)

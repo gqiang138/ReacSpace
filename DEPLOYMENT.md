@@ -5,7 +5,7 @@ This document distinguishes **development** and **release** workflows for ReacSp
 ## Development Version
 
 ### Prerequisites
-- Python >= 3.8
+- Python >= 3.10
 - Git
 - (Optional) Virtual environment tool (`venv`, `conda`)
 
